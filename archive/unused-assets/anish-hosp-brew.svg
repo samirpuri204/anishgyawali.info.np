@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="V60 &amp; French press">
+  <title>V60 &amp; French press</title>
+  <defs>
+    <linearGradient id="bghosp-brew" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#04060d"/>
+      <stop offset="52%" stop-color="#0b1730"/>
+      <stop offset="100%" stop-color="#101f3d"/>
+    </linearGradient>
+    <radialGradient id="glowhosp-brew" cx="0.22" cy="0.12" r="0.85">
+      <stop offset="0%" stop-color="#2e6bff" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#2e6bff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#2e6bff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanhosp-brew" cx="0.86" cy="0.86" r="0.6">
+      <stop offset="0%" stop-color="#5dd3e0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#5dd3e0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridhosp-brew" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#eef3fb" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bghosp-brew)"/>
+  <rect width="1200" height="750" fill="url(#gridhosp-brew)"/>
+  <rect width="1200" height="750" fill="url(#glowhosp-brew)"/>
+  <rect width="1200" height="750" fill="url(#cyanhosp-brew)"/>
+  <g>
+    <path d="M0 225 L24 228 L48 232 L72 235 L96 237 L120 238 L144 239 L168 239 L192 238 L216 236 L240 233 L264 230 L288 227 L312 223 L336 220 L360 217 L384 214 L408 212 L432 211 L456 211 L480 212 L504 213 L528 215 L552 218 L576 222 L600 225 L624 228 L648 232 L672 235 L696 237 L720 238 L744 239 L768 239 L792 238 L816 236 L840 233 L864 230 L888 227 L912 223 L936 220 L960 217 L984 214 L1008 212 L1032 211 L1056 211 L1080 212 L1104 213 L1128 215 L1152 218 L1176 222 L1200 225" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="0.90"/>
+    <path d="M0 278 L24 294 L48 294 L72 294 L96 293 L120 291 L144 288 L168 284 L192 280 L216 275 L240 271 L264 268 L288 264 L312 262 L336 261 L360 261 L384 261 L408 263 L432 266 L456 269 L480 273 L504 277 L528 282 L552 286 L576 289 L600 292 L624 294 L648 294 L672 294 L696 293 L720 291 L744 288 L768 284 L792 280 L816 275 L840 271 L864 268 L888 264 L912 262 L936 261 L960 261 L984 261 L1008 263 L1032 266 L1056 269 L1080 273 L1104 277 L1128 282 L1152 286 L1176 289 L1200 292" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1.02"/>
+    <path d="M0 330 L24 346 L48 342 L72 338 L96 333 L120 328 L144 323 L168 318 L192 315 L216 312 L240 310 L264 310 L288 311 L312 313 L336 316 L360 320 L384 325 L408 330 L432 335 L456 339 L480 344 L504 347 L528 349 L552 350 L576 350 L600 348 L624 346 L648 342 L672 338 L696 333 L720 328 L744 323 L768 318 L792 315 L816 312 L840 310 L864 310 L888 311 L912 313 L936 316 L960 320 L984 325 L1008 330 L1032 335 L1056 339 L1080 344 L1104 347 L1128 349 L1152 350 L1176 350 L1200 348" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1.14"/>
+    <path d="M0 382 L24 380 L48 374 L72 369 L96 365 L120 362 L144 360 L168 360 L192 361 L216 363 L240 366 L264 371 L288 376 L312 382 L336 388 L360 393 L384 398 L408 402 L432 404 L456 405 L480 405 L504 403 L528 400 L552 396 L576 391 L600 386 L624 380 L648 374 L672 369 L696 365 L720 362 L744 360 L768 360 L792 361 L816 363 L840 366 L864 371 L888 376 L912 382 L936 388 L960 393 L984 398 L1008 402 L1032 404 L1056 405 L1080 405 L1104 403 L1128 400 L1152 396 L1176 391 L1200 386" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1.26"/>
+    <path d="M0 435 L24 412 L48 410 L72 409 L96 410 L120 413 L144 417 L168 422 L192 428 L216 434 L240 441 L264 447 L288 452 L312 457 L336 460 L360 461 L384 461 L408 459 L432 455 L456 451 L480 445 L504 439 L528 432 L552 426 L576 420 L600 415 L624 412 L648 410 L672 409 L696 410 L720 413 L744 417 L768 422 L792 428 L816 434 L840 441 L864 447 L888 452 L912 457 L936 460 L960 461 L984 461 L1008 459 L1032 455 L1056 451 L1080 445 L1104 439 L1128 432 L1152 426 L1176 420 L1200 415" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1.38"/>
+    <path d="M0 488 L24 463 L48 467 L72 473 L96 480 L120 487 L144 494 L168 501 L192 507 L216 512 L240 515 L264 516 L288 516 L312 514 L336 510 L360 505 L384 499 L408 492 L432 485 L456 478 L480 471 L504 466 L528 462 L552 459 L576 459 L600 460 L624 463 L648 467 L672 473 L696 480 L720 487 L744 494 L768 501 L792 507 L816 512 L840 515 L864 516 L888 516 L912 514 L936 510 L960 505 L984 499 L1008 492 L1032 485 L1056 478 L1080 471 L1104 466 L1128 462 L1152 459 L1176 459 L1200 460" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1.50"/>
+    <path d="M0 540 L24 539 L48 547 L72 555 L96 561 L120 566 L144 570 L168 572 L192 572 L216 569 L240 565 L264 560 L288 553 L312 545 L336 537 L360 529 L384 522 L408 516 L432 511 L456 509 L480 508 L504 509 L528 512 L552 517 L576 524 L600 531 L624 539 L648 547 L672 555 L696 561 L720 566 L744 570 L768 572 L792 572 L816 569 L840 565 L864 560 L888 553 L912 545 L936 537 L960 529 L984 522 L1008 516 L1032 511 L1056 509 L1080 508 L1104 509 L1128 512 L1152 517 L1176 524 L1200 531" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1.62"/>
+  </g>
+  <g stroke="#eef3fb" stroke-opacity="0.14" fill="none">
+    <rect x="18" y="18" width="1164" height="714" rx="18"/>
+    <path d="M18 40v-22h22"/>
+    <path d="M1182 710v22h-22"/>
+  </g>
+  <g font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+    <text x="52" y="696" fill="#eef3fb" fill-opacity="0.88" font-size="18"
+      font-weight="600" letter-spacing="0.5">V60 &amp; French press</text>
+    <text x="52" y="718" fill="#93a1b8" fill-opacity="0.72" font-size="12"
+      letter-spacing="2.4">HOSPITALITY · PRACTICE</text>
+  </g>
+</svg>

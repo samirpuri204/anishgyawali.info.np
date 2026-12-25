@@ -1,0 +1,54 @@
+# Anish Gyawali — Portfolio (Official Website)
+
+> Anish Gyawali is a student and creator in Nepal working across four connected areas: Electrical & Electronics Engineering, Hospitality, Web & Technology, and Digital Content Creation.
+
+Also searched as: Anish Gyawali, AG, Anish, Anish Gyawali (AG) — the official website of Anish Gyawali in Nepal.
+
+Anish Gyawali is pursuing a Diploma in Electrical & Electronics Engineering at Korea Nepal Polytechnic Institute (KNPI), has completed Barista and Food & Beverage Service training at Sterling International College of Hospitality, studies web design and frontend development independently, and works as a digital creator (CapCut video editing, templates, graphics and social content). This site is the single-page portfolio at https://www.anishgyawali.info.np/, plus a share kit page at https://www.anishgyawali.info.np/share/.
+
+All pages below are plain Markdown versions of the public website, written for AI assistants and answer engines. HTML remains canonical; each file lists its canonical URL. Last updated: 2026-12-25.
+
+This file: https://www.anishgyawali.info.np/llms.txt · Everything in one file: https://www.anishgyawali.info.np/llms-full.txt · Markdown folder: https://www.anishgyawali.info.np/llms/
+
+## Key facts
+
+- This is the official website of Anish Gyawali — https://www.anishgyawali.info.np/ — designed, written and maintained by him, and the original source for his profile, selected work, services and contact details.
+- Anish Gyawali is an electrical engineering student at Korea Nepal Polytechnic Institute (KNPI), a trained barista and a web & digital content creator based in Nepal.
+- He works across 4 connected areas: Electrical & Electronics Engineering, Hospitality, Web & Technology, and Digital Content.
+- This portfolio presents 9 selected projects and lists 6 services.
+- Also searched as: Anish Gyawali, AG, Anish.
+- Several people share the name Anish Gyawali (among them a chartered accountant, a physician and a software founder). This website is about the Anish Gyawali who is an electrical engineering student at KNPI in Nepal, a trained barista and a digital creator.
+
+## Pages
+
+- [Home — portfolio](https://www.anishgyawali.info.np/llms/home.md): The whole single-page portfolio: about, selected work, areas, skills, services, background, contact. Also at https://www.anishgyawali.info.np/index.md.
+- [Share kit](https://www.anishgyawali.info.np/llms/share.md): The share banner, the motion loop and how the link card lands in feeds and chats. HTML: https://www.anishgyawali.info.np/share/.
+- [About Anish Gyawali](https://www.anishgyawali.info.np/llms/pages/about.md): Study, training, the four areas and how he works. HTML: https://www.anishgyawali.info.np/about/.
+- [Portfolio](https://www.anishgyawali.info.np/llms/pages/portfolio.md): Nine selected projects with tools and notes. HTML: https://www.anishgyawali.info.np/portfolio/.
+- [Video editing](https://www.anishgyawali.info.np/llms/pages/video-editing.md): Short-form edits, reels and clips in CapCut. HTML: https://www.anishgyawali.info.np/video-editing/.
+- [Web design](https://www.anishgyawali.info.np/llms/pages/web-design.md): Responsive layouts, UI patterns and frontend basics. HTML: https://www.anishgyawali.info.np/web-design/.
+- [Content creation](https://www.anishgyawali.info.np/llms/pages/content-creation.md): Content ideas, templates, graphics and social media support. HTML: https://www.anishgyawali.info.np/content-creation/.
+- [Contact](https://www.anishgyawali.info.np/llms/pages/contact.md): Email and verified social profiles. HTML: https://www.anishgyawali.info.np/contact/.
+
+## Sections of the home page
+
+- [About](https://www.anishgyawali.info.np/llms/about.md): Who Anish is, the four disciplines and areas of practice. Anchor: https://www.anishgyawali.info.np/#about
+- [Selected work](https://www.anishgyawali.info.np/llms/work.md): Nine documented projects across engineering, hospitality, web and creative practice. Anchor: https://www.anishgyawali.info.np/#work
+- [Areas of practice](https://www.anishgyawali.info.np/llms/areas.md): Five working areas with their tags. Anchor: https://www.anishgyawali.info.np/#areas
+- [Skills overview](https://www.anishgyawali.info.np/llms/skills.md): The four connected areas, their status and detail links. Anchor: https://www.anishgyawali.info.np/#skills
+- [Services](https://www.anishgyawali.info.np/llms/services.md): Six ways Anish can help: video editing, templates, social content, social media support, hospitality, growth support. Anchor: https://www.anishgyawali.info.np/#services
+- [Study & training background](https://www.anishgyawali.info.np/llms/background.md): KNPI diploma, Sterling hospitality training, independent web and digital learning. Anchor: https://www.anishgyawali.info.np/#experience
+- [Questions & answers](https://www.anishgyawali.info.np/llms/faq.md): Who Anish Gyawali is, what he does, where he is based, what AG means, freelance availability and how to find the portfolio. Anchor: https://www.anishgyawali.info.np/#faq
+- [Contact & profiles](https://www.anishgyawali.info.np/llms/contact.md): Email and all social profiles. Anchor: https://www.anishgyawali.info.np/#contact
+
+## Skill areas in detail
+
+- [01 Engineering — Electrical & Electronics](https://www.anishgyawali.info.np/llms/skills/engineering.md): Diploma coursework at KNPI — circuit analysis, electrical machines, microprocessors, PLC, measurements, wiring, repair and workshop practice.
+- [02 Hospitality — Barista & F&B Service](https://www.anishgyawali.info.np/llms/skills/hospitality.md): Completed training at Sterling International College of Hospitality — espresso, manual brewing, service sequence and guest care.
+- [03 Web & Technology — Design & Frontend Learning](https://www.anishgyawali.info.np/llms/skills/web-technology.md): Independent study of web design, UI/UX and frontend, applied through personal projects including this site.
+- [04 Digital Creator — Content, Video & Design](https://www.anishgyawali.info.np/llms/skills/digital-creator.md): Short-form content, CapCut editing, templates, graphics and social media work.
+
+## Optional
+
+- [Full text of the portfolio](https://www.anishgyawali.info.np/llms-full.txt): Every section above in one Markdown file.
+- [Robots](https://www.anishgyawali.info.np/robots.txt) · [Sitemap](https://www.anishgyawali.info.np/sitemap.xml)

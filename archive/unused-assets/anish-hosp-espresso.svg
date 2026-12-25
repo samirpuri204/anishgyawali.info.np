@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="Espresso extraction">
+  <title>Espresso extraction</title>
+  <defs>
+    <linearGradient id="bghosp-espresso" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#04060d"/>
+      <stop offset="52%" stop-color="#0b1730"/>
+      <stop offset="100%" stop-color="#101f3d"/>
+    </linearGradient>
+    <radialGradient id="glowhosp-espresso" cx="0.22" cy="0.12" r="0.85">
+      <stop offset="0%" stop-color="#2e6bff" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#2e6bff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#2e6bff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanhosp-espresso" cx="0.86" cy="0.86" r="0.6">
+      <stop offset="0%" stop-color="#5dd3e0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#5dd3e0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridhosp-espresso" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#eef3fb" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bghosp-espresso)"/>
+  <rect width="1200" height="750" fill="url(#gridhosp-espresso)"/>
+  <rect width="1200" height="750" fill="url(#glowhosp-espresso)"/>
+  <rect width="1200" height="750" fill="url(#cyanhosp-espresso)"/>
+  <g>
+    <circle cx="744" cy="413" r="50" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1"/>
+    <circle cx="744" cy="413" r="92" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1"/>
+    <circle cx="744" cy="413" r="134" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1"/>
+    <circle cx="744" cy="413" r="176" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1"/>
+    <circle cx="744" cy="413" r="218" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1"/>
+    <circle cx="744" cy="413" r="260" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1"/>
+    <circle cx="744" cy="413" r="302" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1"/>
+    <circle cx="744" cy="413" r="344" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1"/>
+    <circle cx="744" cy="413" r="386" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1"/>
+    <circle cx="744" cy="413" r="8" fill="#2e6bff" fill-opacity="0.7"/>
+  </g>
+  <g stroke="#eef3fb" stroke-opacity="0.14" fill="none">
+    <rect x="18" y="18" width="1164" height="714" rx="18"/>
+    <path d="M18 40v-22h22"/>
+    <path d="M1182 710v22h-22"/>
+  </g>
+  <g font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+    <text x="52" y="696" fill="#eef3fb" fill-opacity="0.88" font-size="18"
+      font-weight="600" letter-spacing="0.5">Espresso extraction</text>
+    <text x="52" y="718" fill="#93a1b8" fill-opacity="0.72" font-size="12"
+      letter-spacing="2.4">HOSPITALITY · PRACTICE</text>
+  </g>
+</svg>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-label="PLC ladder exercise">
+  <title>PLC ladder exercise</title>
+  <defs>
+    <linearGradient id="bgeng-plc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#04060d"/>
+      <stop offset="52%" stop-color="#0b1730"/>
+      <stop offset="100%" stop-color="#101f3d"/>
+    </linearGradient>
+    <radialGradient id="gloweng-plc" cx="0.22" cy="0.12" r="0.85">
+      <stop offset="0%" stop-color="#2e6bff" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#2e6bff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#2e6bff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyaneng-plc" cx="0.86" cy="0.86" r="0.6">
+      <stop offset="0%" stop-color="#5dd3e0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#5dd3e0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grideng-plc" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#eef3fb" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bgeng-plc)"/>
+  <rect width="1200" height="750" fill="url(#grideng-plc)"/>
+  <rect width="1200" height="750" fill="url(#gloweng-plc)"/>
+  <rect width="1200" height="750" fill="url(#cyaneng-plc)"/>
+  <g>
+    <rect x="0" y="192" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="64" y="128" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="64" y="320" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="64" y="384" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="64" y="512" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="64" y="576" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="64" y="704" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="128" y="192" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="128" y="448" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="128" y="576" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="128" y="640" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="192" y="256" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="192" y="576" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="192" y="640" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="256" y="64" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="256" y="192" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="256" y="448" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="320" y="64" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="320" y="384" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="320" y="640" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="384" y="128" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="384" y="576" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="384" y="640" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="448" y="0" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="448" y="64" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="448" y="128" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="448" y="448" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="512" y="256" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="512" y="512" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="512" y="576" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="576" y="256" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="576" y="320" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="576" y="384" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="640" y="64" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="640" y="384" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="640" y="640" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="704" y="64" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="704" y="512" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="768" y="576" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="832" y="64" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="832" y="512" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="896" y="384" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="896" y="448" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="896" y="640" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="960" y="448" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1024" y="64" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1024" y="320" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1024" y="384" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1024" y="448" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1024" y="512" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1024" y="640" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1088" y="64" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1088" y="192" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1088" y="320" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1088" y="640" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1088" y="704" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1152" y="0" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1152" y="64" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1152" y="128" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1152" y="192" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1152" y="256" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="1152" y="640" width="10" height="10" fill="#9dc0ff" fill-opacity="0.4"/>
+    <rect x="763" y="279" width="160" height="122" rx="10" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1"/>
+    <rect x="672" y="519" width="115" height="69" rx="10" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1"/>
+    <rect x="675" y="302" width="137" height="93" rx="10" stroke="#9dc0ff" stroke-opacity="0.30" fill="none" stroke-width="1"/>
+  </g>
+  <g stroke="#eef3fb" stroke-opacity="0.14" fill="none">
+    <rect x="18" y="18" width="1164" height="714" rx="18"/>
+    <path d="M18 40v-22h22"/>
+    <path d="M1182 710v22h-22"/>
+  </g>
+  <g font-family="Inter, 'Segoe UI', system-ui, sans-serif">
+    <text x="52" y="696" fill="#eef3fb" fill-opacity="0.88" font-size="18"
+      font-weight="600" letter-spacing="0.5">PLC ladder exercise</text>
+    <text x="52" y="718" fill="#93a1b8" fill-opacity="0.72" font-size="12"
+      letter-spacing="2.4">ENGINEERING · LAB</text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+# Share kit — Anish Gyawali
+
+> Page summary for https://www.anishgyawali.info.np/share/: the motion share banner for the portfolio, the still poster used for link previews, and the files in the kit.
+
+Canonical: https://www.anishgyawali.info.np/share/
+Markdown: https://www.anishgyawali.info.np/share/index.md
+Parent index: https://www.anishgyawali.info.np/llms.txt
+
+## Pages
+
+- [Share kit (Markdown)](https://www.anishgyawali.info.np/share/index.md): The full description of the page and the banner.
+- [Portfolio home](https://www.anishgyawali.info.np/): The main portfolio page.
+
+## Assets
+
+- [Still poster — og-image.jpg](https://www.anishgyawali.info.np/og-image.jpg): 1200 x 630 JPEG used for link previews.
+- [Motion banner — MP4](https://www.anishgyawali.info.np/share/banner-motion.mp4): 8 second loop, 30 fps, H.264.
+- [Motion banner — WebM](https://www.anishgyawali.info.np/share/banner-motion.webm): 8 second loop, VP9.
+- [Motion banner — GIF](https://www.anishgyawali.info.np/share/banner-motion.gif): 600 px, for chat.
+- [Live HTML banner](https://www.anishgyawali.info.np/share/motion-banner.html): The same loop rendered in HTML; not a content page.

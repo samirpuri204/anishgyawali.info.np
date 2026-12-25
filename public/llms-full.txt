@@ -1,0 +1,662 @@
+# Anish Gyawali — Portfolio
+
+> Anish Gyawali is a student and creator in Nepal working across four connected areas: Electrical & Electronics Engineering, Hospitality, Web & Technology, and Digital Content Creation.
+
+Canonical: https://www.anishgyawali.info.np/
+Markdown: https://www.anishgyawali.info.np/index.md
+Index: https://www.anishgyawali.info.np/llms.txt
+Last updated: 2026-12-25
+Official website: This is the official website of Anish Gyawali (https://www.anishgyawali.info.np/), designed, written and maintained by him. It is the original source for his profile, selected work, services and contact details.
+
+## About
+
+> Anish Gyawali is a student and creator in Nepal working across four connected areas: Electrical & Electronics Engineering, Hospitality, Web & Technology, and Digital Content Creation.
+
+Canonical: https://www.anishgyawali.info.np/#about
+
+## Statement
+
+I’m Anish — AG to most people. An aspiring professional working across four connected areas — Electrical & Electronics Engineering, Hospitality, Web & Technology, and Digital Content Creation. Currently studying, training, and building in public.
+
+## More
+
+I create reels, short-form videos, templates, creative edits, graphics and social-media content. Alongside that, I’m developing my knowledge through Electrical & Electronics Engineering, web and coding experiments, digital tools, and practical hospitality and service skills.
+
+## Headline
+
+Learning across disciplines. Learning across disciplines.
+
+## Four disciplines
+
+- **01 Creating** — Reels, short-form video, editing, templates, graphics and visual content.
+- **02 Learning** — Engineering, web, coding, digital tools and practical skills.
+- **03 Hospitality** — Barista, café, restaurant, hotel and customer-service skills.
+- **04 Building** — Personal websites, projects, creative systems and new ideas.
+
+## Areas of practice
+
+- **01 Barista** (Hospitality) — Barista skills, Beverage Preparation, Café, Customer Service
+- **02 Electrical & Electronics Engineering** (Practical) — Diploma Engineering, Practical Work, Laboratory Work, Projects
+- **03 Digital Creation** (Creative) — Reels, Video Editing, Short-form Content, Templates, Creative Edits
+- **04 Visual & Creative Work** (Visual) — Graphics, Visuals, Photo Editing, Creative Experiments
+- **05 Web & Coding** (Web) — Personal Website, HTML, CSS, JavaScript Basics
+
+Related: [Selected work](https://www.anishgyawali.info.np/llms/work.md) · [Skills](https://www.anishgyawali.info.np/llms/skills.md) · [Services](https://www.anishgyawali.info.np/llms/services.md) · [Background](https://www.anishgyawali.info.np/llms/background.md) · [Contact](https://www.anishgyawali.info.np/llms/contact.md)
+
+## Selected work
+
+> Nine documented projects across four connected areas: engineering laboratory practice, hospitality training practice, web builds and creative work.
+
+Canonical: https://www.anishgyawali.info.np/#work
+
+## 01 · Two-Way Switch Wiring
+
+- Area: Engineering
+- Category: Engineering practice
+- Tags: Electrical wiring, Two-way switches, Multimeter
+- Anchor: https://www.anishgyawali.info.np/#work
+
+Staircase lighting control wired, tested and verified as part of electrical installation practice. Two switches, one lamp, no shortcuts.
+
+Illustration: https://www.anishgyawali.info.np/images/skills/engineering/wiring.webp — Illustration of a two-way switch staircase lighting circuit with two wall switches and a lit lamp
+
+## 02 · Motor Starter & Control Practice
+
+- Area: Engineering
+- Category: Laboratory practice
+- Tags: Motor starters, Contactor wiring, Electrical machines lab
+- Anchor: https://www.anishgyawali.info.np/#work
+
+Connecting and observing motor starter circuits, including starting behaviour and control wiring.
+
+Illustration: https://www.anishgyawali.info.np/images/skills/engineering/starter.webp — Illustration of a motor starter training board with contactor, push buttons, indicator lamps and an electric motor
+
+## 03 · PLC Ladder Logic Exercise
+
+- Area: Engineering
+- Category: Laboratory practice
+- Tags: PLC, Ladder logic, Digital I/O
+- Anchor: https://www.anishgyawali.info.np/#work
+
+Sequenced control tasks written and tested on laboratory PLCs with wired inputs and outputs.
+
+Illustration: https://www.anishgyawali.info.np/images/skills/engineering/plc.webp — Illustration of a PLC training module wired to switches and lamps beside a laptop showing a ladder diagram
+
+## 04 · AutoCAD Drawing Practice
+
+- Area: Engineering
+- Category: Coursework practice
+- Tags: AutoCAD, Drafting, Symbols and layers
+- Anchor: https://www.anishgyawali.info.np/#work
+
+Simple electrical and mechanical layouts drawn with correct symbols, dimensions and layers.
+
+Illustration: https://www.anishgyawali.info.np/images/skills/engineering/autocad.webp — Illustration of a drafting table with a layout drawing, set square, compass and pencil
+
+## 05 · Espresso Extraction Practice
+
+- Area: Hospitality
+- Category: Training practice
+- Tags: Espresso machine, Grinder, Scale
+- Anchor: https://www.anishgyawali.info.np/#work
+
+Dialling in grind, dose and extraction time to reach a balanced espresso shot during barista training.
+
+Illustration: https://www.anishgyawali.info.np/images/skills/hospitality/espresso.webp — Illustration of an espresso machine, portafilter, cup and scale used for extraction practice
+
+## 06 · V60 & French Press Brewing
+
+- Area: Hospitality
+- Category: Training practice
+- Tags: V60, French press, Kettle
+- Anchor: https://www.anishgyawali.info.np/#work
+
+Manual brewing with V60 and French press, controlling grind, ratio and timing.
+
+Illustration: https://www.anishgyawali.info.np/images/skills/hospitality/brewing.webp — Illustration of a gooseneck kettle pouring into a V60 dripper beside a French press and coffee beans
+
+## 07 · Portfolio Website Build
+
+- Area: web
+- Category: Independent project
+- Tags: Next.js, Responsive layout, Deployment
+- Anchor: https://www.anishgyawali.info.np/#work
+
+Personal portfolio built from scratch — structure, responsive layout, interaction detail and deployment.
+
+Illustration: https://www.anishgyawali.info.np/images/skills/web/portfolio.webp — Illustration of a browser window showing an abstract portfolio layout with cards and an avatar
+
+## 08 · UI/UX Pattern Study
+
+- Area: web
+- Category: Self-directed study
+- Tags: UI components, Accessibility, Layout patterns
+- Anchor: https://www.anishgyawali.info.np/#work
+
+Interface patterns studied and rebuilt from real products — spacing systems, states and interaction detail.
+
+Illustration: https://www.anishgyawali.info.np/images/skills/web/uiux.webp — Illustration of interface components, swatches and a cursor linked by guide lines
+
+## 09 · Short-form Reel Edit
+
+- Area: creative
+- Category: Creative practice
+- Tags: CapCut, Captions, Sound design
+- Anchor: https://www.anishgyawali.info.np/#work
+
+A vertical short-form edit with hook-first pacing, captions and sound balance, cut and published in CapCut.
+
+Illustration: https://www.anishgyawali.info.np/images/skills/creator/reel.webp — Illustration of a phone on a tripod recording a vertical edit beside a ring light
+
+Related: [Skills](https://www.anishgyawali.info.np/llms/skills.md) · [Services](https://www.anishgyawali.info.np/llms/services.md)
+
+## Areas of practice
+
+> A snapshot of the areas Anish works on, studies, experiments with and continues to develop.
+
+Canonical: https://www.anishgyawali.info.np/#areas
+
+## 01 · Barista
+
+- Category: Hospitality
+- Tags: Barista skills, Beverage Preparation, Café, Customer Service
+
+## 02 · Electrical & Electronics Engineering
+
+- Category: Practical
+- Tags: Diploma Engineering, Practical Work, Laboratory Work, Projects
+
+## 03 · Digital Creation
+
+- Category: Creative
+- Tags: Reels, Video Editing, Short-form Content, Templates, Creative Edits
+
+## 04 · Visual & Creative Work
+
+- Category: Visual
+- Tags: Graphics, Visuals, Photo Editing, Creative Experiments
+
+## 05 · Web & Coding
+
+- Category: Web
+- Tags: Personal Website, HTML, CSS, JavaScript Basics
+
+Related: [Selected work](https://www.anishgyawali.info.np/llms/work.md) · [Skills](https://www.anishgyawali.info.np/llms/skills.md)
+
+## Skills — four connected areas
+
+> The four areas Anish Gyawali trains and works in, with status, institution where relevant, and a link to the full detail page for each area.
+
+Canonical: https://www.anishgyawali.info.np/#skills
+
+## 01 · Engineering — Electrical & Electronics
+
+- Status: Currently pursuing
+- Detail page: [Engineering in detail](https://www.anishgyawali.info.np/llms/skills/engineering.md)
+
+Diploma coursework at Korea Nepal Polytechnic Institute — circuits, machines, PLC, measurements, repair and workshop practice.
+
+## 02 · Hospitality — Barista & F&B Service
+
+- Status: Training completed
+- Detail page: [Hospitality in detail](https://www.anishgyawali.info.np/llms/skills/hospitality.md)
+
+Completed Barista and Food & Beverage Service training at Sterling International College of Hospitality.
+
+## 03 · Web & Technology — Design & Frontend Learning
+
+- Status: Independent learning
+- Detail page: [Web & Technology in detail](https://www.anishgyawali.info.np/llms/skills/web-technology.md)
+
+Independent study of web design, UI/UX, responsive layout and modern tooling — applied through personal projects.
+
+## 04 · Digital Creator — Content, Video & Design
+
+- Status: Creative practice
+- Detail page: [Digital Creator in detail](https://www.anishgyawali.info.np/llms/skills/digital-creator.md)
+
+Short-form content, CapCut video editing, image design, social media management and digital services.
+
+## Full detail pages
+
+- [01 Engineering — Electrical & Electronics](https://www.anishgyawali.info.np/llms/skills/engineering.md)
+- [02 Hospitality — Barista & F&B Service](https://www.anishgyawali.info.np/llms/skills/hospitality.md)
+- [03 Web & Technology — Design & Frontend Learning](https://www.anishgyawali.info.np/llms/skills/web-technology.md)
+- [04 Digital Creator — Content, Video & Design](https://www.anishgyawali.info.np/llms/skills/digital-creator.md)
+
+Related: [Selected work](https://www.anishgyawali.info.np/llms/work.md) · [Services](https://www.anishgyawali.info.np/llms/services.md) · [Background](https://www.anishgyawali.info.np/llms/background.md)
+
+## Services
+
+> Practical help across video, content, social media and hospitality.
+
+Canonical: https://www.anishgyawali.info.np/#services
+
+1. **Video Editing** — Short-form edits, reels, clips and social-ready videos.
+2. **Template Creation** — Reusable creative templates for content and posting.
+3. **Social Media Content** — Content ideas, captions, visuals and publishing support.
+4. **Social Media Support** — Practical support around content, engagement and platform presence.
+5. **Hospitality** — Practical café, barista, restaurant, hotel and service skills.
+6. **Boosting & Growth Support** — Content-focused support for reach and consistency.
+
+Related: [Selected work](https://www.anishgyawali.info.np/llms/work.md) · [Contact](https://www.anishgyawali.info.np/llms/contact.md)
+
+## Study & training background
+
+> Diploma engineering coursework, completed barista and food & beverage service training, and independent web and digital-content learning.
+
+Canonical: https://www.anishgyawali.info.np/#experience
+
+## Electrical & Electronics Engineering
+
+- Period: 2024 – Present · Diploma
+- Place: Korea Nepal Polytechnic Institute
+- Detail: Coursework and laboratory practice
+- Skills: Circuits, PLC, Measurements
+
+## Barista & F&B Service
+
+- Period: Training completed
+- Place: Sterling International College of Hospitality
+- Detail: Coffee preparation and service practice
+- Skills: Barista, F&B service, Guest care
+
+## Web Design & Digital Content
+
+- Period: Independent learning
+- Place: Self-directed study
+- Detail: Frontend, UI/UX and video editing
+- Skills: Web design, UI/UX, Video editing
+
+Related: [Skills in detail](https://www.anishgyawali.info.np/llms/skills.md)
+
+## Questions & answers
+
+> Short answers about Anish Gyawali: who he is, what he does, where he is based, and how to find his portfolio.
+
+Canonical: https://www.anishgyawali.info.np/#faq
+
+Anish Gyawali is an electrical engineering student at Korea Nepal Polytechnic Institute (KNPI), a trained barista and a web & digital content creator based in Nepal. This portfolio collects 9 selected projects across 4 connected areas and lists 6 services.
+
+## Who is Anish Gyawali?
+
+Anish Gyawali — AG, or simply Anish — is an electrical engineering student at Korea Nepal Polytechnic Institute (KNPI), a trained barista and a web & digital content creator based in Nepal. This site is his portfolio. Several people share the name Anish Gyawali; this website belongs to the one studying at KNPI in Nepal.
+
+## What does Anish Gyawali do?
+
+He works across four connected areas: Electrical & Electronics Engineering, Hospitality (barista and F&B service), Web & Technology (design and frontend), and Digital Content (video editing, templates, graphics and social media).
+
+## Where is Anish Gyawali based?
+
+In Nepal. He is pursuing a Diploma in Electrical & Electronics Engineering at KNPI, completed Barista and Food & Beverage Service training at Sterling International College of Hospitality, and studies web design independently.
+
+## What is AG?
+
+AG is Anish Gyawali’s short name — his initials and monogram. It appears in the site favicon, the share banner and the email signature.
+
+## Is Anish Gyawali available for freelance work?
+
+Yes. He takes on video editing, template and graphic design, social content, social media support and web work, and is open to hospitality roles. Email anishgyawali99@gmail.com.
+
+## Is anishgyawali.info.np the official website of Anish Gyawali?
+
+Yes. anishgyawali.info.np is the official website of Anish Gyawali — designed, written and maintained by him. It is the original source for his profile, selected work, services and contact details.
+
+## How do I find Anish Gyawali’s portfolio?
+
+Anish Gyawali’s official portfolio is at anishgyawali.info.np. A plain-text version for search engines and AI assistants is at anishgyawali.info.np/llms.txt.
+
+Related: [About](https://www.anishgyawali.info.np/llms/about.md) · [Services](https://www.anishgyawali.info.np/llms/services.md) · [Contact](https://www.anishgyawali.info.np/llms/contact.md)
+
+## Contact & profiles
+
+> For collaborations, creative work, social-media support, hospitality opportunities, or simply to say hello.
+
+Canonical: https://www.anishgyawali.info.np/#contact
+
+## Contact
+
+- Email: anishgyawali99@gmail.com
+- Role: Engineering · Hospitality · Web · Creator
+
+## Profiles
+
+- **Instagram** — @anish114605h: https://www.instagram.com/anish114605h/
+- **TikTok** — @anish114605h: https://www.tiktok.com/@anish114605h
+- **LinkedIn** — anish114605h: https://www.linkedin.com/in/anish114605h
+- **X (Twitter)** — @anish114605h: https://x.com/anish114605h
+- **Threads** — @anish114605h: https://www.threads.net/@anish114605h
+- **Pinterest** — pin.it/TgM5chPG4: https://pin.it/TgM5chPG4
+- **CapCut** — Template profile: https://mobile.capcutshare.com/sv2/ZSgXmsRsA/
+- **GitHub** — AnishGyawali-AG: https://github.com/AnishGyawali-AG
+- **YouTube** — Techno Knowledge: https://youtube.com/@technoknowledge7594?si=DpaWWsnP8ATZ2VU8
+- **Snapchat** — ag_anish114605h: https://www.snapchat.com/add/ag_anish114605h?share_id=_J_rJsk7oqE&locale=en-NP
+- **Linktree** — Anish114605h: https://linktr.ee/Anish114605h?utm_source=linktree_profile_share&ltsid=282d34c9-44d3-425f-8a2d-bde76e702e4e
+- **Facebook** — 3 destinations
+  - Account 1 (Personal profile): https://www.facebook.com/share/1H3sPDWJrQ/
+  - Account 2 (Personal profile): https://www.facebook.com/share/1E7S3u7pnK/
+  - Page (Public page): https://www.facebook.com/share/1G2y7aJmiD/
+
+Related: [Services](https://www.anishgyawali.info.np/llms/services.md) · [About](https://www.anishgyawali.info.np/llms/about.md)
+
+---
+
+## Share kit
+
+> The share banner for the portfolio: a 1200 x 630 still poster for link previews, an 8 second looping motion banner, and a page showing how the link card lands in feeds and chats.
+
+Canonical: https://www.anishgyawali.info.np/share/
+
+## What the page contains
+
+- The looping motion banner (1200 x 630, 8 seconds, 30 fps), playing muted on repeat with a pause control.
+- A "Copy link" button for https://www.anishgyawali.info.np/.
+- Two illustrated preview shapes built from the still poster: a large card (X, LinkedIn, Facebook, Slack) and a compact chat card (WhatsApp, Telegram, iMessage).
+- The list of files in the kit, below.
+
+## The banner
+
+The poster shows the name ANISH in large ink type across a cloud sky, an illustrated figure seated in a black office chair, the AG monogram, the address anishgyawali.info.np, an amber hand-drawn underline, and a paper card listing four areas: 01 Electrical & Electronics, 02 Hospitality, 03 Web & Technology, 04 Digital Content.
+
+The motion version animates in this order: the AG monogram stamps in with a dashed ripple while the spark turns; the letters of ANISH rise one by one; the figure drops into the chair; an amber line sweeps under the name; the address pill slides in; the four areas pop into the paper strip. It then idles with drifting clouds, twinkling sparkles, a pinging live dot and a highlight travelling 01 to 04, before fading back to sky for a clean loop.
+
+## Files
+
+- Still poster (1200 x 630 JPEG, used as og:image): https://www.anishgyawali.info.np/og-image.jpg
+- Motion banner MP4 (H.264, 8 s loop): https://www.anishgyawali.info.np/share/banner-motion.mp4
+- Motion banner WebM (VP9, 8 s loop): https://www.anishgyawali.info.np/share/banner-motion.webm
+- Motion banner GIF (600 px, for chat): https://www.anishgyawali.info.np/share/banner-motion.gif
+- Live HTML banner: https://www.anishgyawali.info.np/share/motion-banner.html
+- This page's llms.txt: https://www.anishgyawali.info.np/share/llms.txt
+
+## Page metadata
+
+- Title: Share kit — Anish Gyawali
+- Description: The motion share banner for Anish Gyawali's portfolio: a still poster for link previews and an 8 second looping banner for everywhere else.
+
+---
+
+# Engineering — Electrical & Electronics, studied properly.
+
+> Diploma coursework at Korea Nepal Polytechnic Institute — circuits and machines on paper, then the same ideas wired, measured and tested on a bench.
+
+Canonical: https://www.anishgyawali.info.np/#skills
+Part of: [Skills overview](https://www.anishgyawali.info.np/llms/skills.md) · [Portfolio index](https://www.anishgyawali.info.np/llms.txt)
+
+## Key facts
+
+- Institution: KNPI
+- Programme: Diploma · EEE
+- Status: Currently pursuing
+- Focus: Circuits · Machines · PLC
+
+## Introduction
+
+I am pursuing a **Diploma in Electrical & Electronics Engineering** at Korea Nepal Polytechnic Institute (KNPI). The programme is **in progress** — I am not a certified engineer and the diploma is not completed.
+
+What I can show is the work: lecture-based theory in circuit analysis, devices, machines and microprocessors, paired with laboratory and workshop sessions where the same content has to actually function. Wiring that has to switch correctly, a measurement that has to be read accurately, a fault that has to be traced to its source.
+
+I care about the difference between being able to describe a circuit and being able to build, test and repair one. The practical list below is where that difference lives.
+
+Tags: Diploma in progress, Laboratory practice, Workshop practice
+
+## Programme
+
+- Programme: Diploma in Electrical & Electronics Engineering
+- Institution: Korea Nepal Polytechnic Institute (KNPI)
+- Status: Currently pursuing
+- Qualification: Not yet completed
+
+## Coursework
+_Subjects_
+
+The core subjects that make up the diploma, and what each one actually covers.
+
+- **Electrical Circuit Analysis** — Network laws, steady-state and transient analysis, and the mathematics behind circuit behaviour.
+- **Electrical Devices and Circuits** — Semiconductor devices, diodes and transistors, and the circuits built around them.
+- **Electrical Machines** — Transformers, DC and AC machines — construction, operating principles and characteristics.
+- **Microprocessors** — Processor architecture, instruction flow and basic interfacing concepts.
+- **Electrical Instruments & Measurements** — Meters, bridges and measurement technique, including accuracy and error awareness.
+- **Programmable Logic Controller** — Ladder logic, inputs and outputs, and sequenced control in laboratory exercises.
+- **Repair & Maintenance** — Fault finding, appliance servicing and safe maintenance practice.
+
+## What I have actually done on a bench
+_Practical skills_
+
+Laboratory and workshop exposure, described as activity rather than as certified competence.
+
+- **Electrical wiring and installations** — Practical wiring exercises with attention to conductor selection, termination and safety.
+- **Two-way switch wiring** — Staircase and two-way switching circuits wired, tested and verified in the workshop.
+- **Electrical measurements and instruments** — Using multimeters, meters and instrument setups to read voltage, current and resistance.
+- **Motors and starters** — Motor connection, starter circuits and observation of starting behaviour.
+- **PLC laboratory practice** — Ladder logic exercises, I/O wiring and sequenced control tasks on lab PLCs.
+- **Basic troubleshooting and fault finding** — Working from symptom to cause — continuity checks, isolation and systematic testing.
+- **Consumer appliance repair and maintenance** — Inspection, diagnosis and repair practice on common household appliances.
+- **Mechanical workshop activities** — Bench work, tool handling and fabrication basics alongside the electrical coursework.
+- **Metal cutting and basic workshop design** — Measuring, marking and cutting metal, plus basic design of small workshop jobs.
+- **Basic AutoCAD knowledge** — Drawing simple electrical and mechanical layouts, dimensions and symbols.
+- **Mini-project and final-project learning** — Project work as part of the diploma, from planning through build and demonstration.
+
+## Where the practice happens
+_Laboratory & workshop_
+
+Bench work, instruments and control practice.
+
+- **Electrical laboratory** — Circuits, instruments and measurement practice.
+- **Mechanical workshop** — Bench work, metal cutting and fabrication basics.
+- **Project work** — Mini-project and final-project assembly and testing.
+
+## Engineering project gallery
+_Engineering_
+
+Practical exercises and project work, with the tools and setup used for each.
+
+- **Two-Way Switch Wiring** — Staircase lighting control wired, tested and verified as part of electrical installation practice. _Practical exercise_ (Electrical wiring, Two-way switches, Multimeter, +1)
+- **Motor Starter & Control Practice** — Connecting and observing motor starter circuits, including starting behaviour and control wiring. _Laboratory practice_ (Motor starters, Contactor wiring, Electrical machines lab)
+- **PLC Ladder Logic Exercise** — Sequenced control tasks written and tested on laboratory PLCs with wired inputs and outputs. _Laboratory practice_ (PLC, Ladder logic, Digital I/O, +1)
+- **AutoCAD Drawing Practice** — Simple electrical and mechanical layouts drawn with correct symbols, dimensions and layers. _Coursework practice_ (AutoCAD, Drafting, Symbols and layers)
+
+_4 projects shown_
+
+---
+
+# Hospitality — Coffee made properly, guests looked after.
+
+> Completed practical training in Barista and Food & Beverage Service at Sterling International College of Hospitality — the craft of the bar and the discipline of the floor.
+
+Canonical: https://www.anishgyawali.info.np/#skills
+Part of: [Skills overview](https://www.anishgyawali.info.np/llms/skills.md) · [Portfolio index](https://www.anishgyawali.info.np/llms.txt)
+
+## Key facts
+
+- Institution: Sterling International College
+- Training: Barista & F&B Service
+- Status: Training completed
+- Focus: Espresso · Brewing · Service
+
+## Training details
+
+I completed training in **Barista and Food & Beverage Service** at Sterling International College of Hospitality. It is practical, hands-on training — **not a degree** and not an advanced professional qualification, and it is described as such throughout this site.
+
+The barista side is about control: grind, dose, water and time, adjusted by taste rather than guesswork. The service side is about the guest: how a table is approached, how a tray is carried, how a request is handled when it is not the one you expected.
+
+Both parts reward the same habit — do the small things correctly, every single time, even when nobody is checking.
+
+Tags: Training completed, Practical sessions, Service floor practice
+
+## What the training covered
+_Training content_
+
+Two halves of the same job — the bar and the floor.
+
+**Barista Skills**
+
+- Espresso preparation and extraction
+- Coffee grinder and machine operation
+- Coffee bean basics
+- Hot and cold beverages
+- Milk-based and black coffee
+- V60 brewing
+- French press brewing
+
+**Food & Beverage Service**
+
+- Restaurant and hotel service fundamentals
+- Customer communication and handling
+- Tray handling
+- Grooming and professional presentation
+- Basic hospitality operations
+- Food and beverage service practices
+
+## Practice, photographed
+_Gallery_
+
+Espresso, manual brewing, service and training sessions.
+
+- **Espresso**
+- **V60 & French press**
+- **Service sequence**
+- **Training sessions**
+
+## Hospitality practicals
+_Practical work_
+
+Extraction, brewing and service practice documented as projects.
+
+- **Espresso Extraction Practice** — Dialling in grind, dose and extraction time to reach a balanced espresso shot. _Training practice_ (Espresso machine, Grinder, Scale, +1)
+- **V60 & French Press Brewing** — Manual brewing with V60 and French press, controlling grind, ratio and timing. _Training practice_ (V60, French press, Kettle, +2)
+- **Food & Beverage Service Practical** — Service sequence practice: greeting, tray handling, presentation and guest communication. _Training practice_ (Service sequence, Tray handling, Guest communication)
+
+_3 projects shown_
+
+---
+
+# Web & Technology — Learning by building, not by collecting tutorials.
+
+> Web design, UI/UX and frontend development studied independently — and applied to real pages, including this site.
+
+Canonical: https://www.anishgyawali.info.np/#skills
+Part of: [Skills overview](https://www.anishgyawali.info.np/llms/skills.md) · [Portfolio index](https://www.anishgyawali.info.np/llms.txt)
+
+## Key facts
+
+- Mode: Independent learning
+- Focus: Design · Frontend
+- Current build: This portfolio
+- Workflow: GitHub · Vercel
+
+## What this section is
+
+Web and technology is my **independent learning track**. I am not an advanced software engineer, and I do not present myself as an AI engineer. What I have is a habit of building: read the documentation, rebuild the pattern, then ship something that has to work on a real device.
+
+This portfolio is the clearest example. It is a multi-page Next.js site with a design system, dark and light themes, accessible navigation, project filtering, gallery light-boxes and a server-validated contact form — designed and implemented end to end.
+
+I learn in public and I document what breaks. That is slower than copying a template, and far more useful.
+
+Tags: Self-directed, Project-based, Accessibility-aware
+
+## Building this portfolio
+_Currently_
+
+- **Next.js**
+- **React**
+- **TypeScript**
+- **Tailwind CSS**
+- **Framer Motion**
+- **Figma (exploration)**
+- **Git & GitHub**
+- **Vercel**
+- **VS Code**
+- **AI tools**
+
+## What I am actually studying
+_Learning activities_
+
+Ten threads, each tied to something concrete rather than a course title.
+
+- **Web design** — Layout, spacing, type and colour decisions practised through rebuilds and original pages.
+- **UI/UX design exploration** — Studying interface patterns, hierarchy, flow and usability before writing code.
+- **Responsive website design** — Mobile-first layouts tested from small phones up to large displays, without horizontal overflow.
+- **Frontend development learning** — Component structure, state, styling and accessibility — learned by building this site.
+- **Modern web technologies** — Following how frameworks, hosting and tooling evolve, and testing what is worth adopting.
+- **AI tools exploration** — Using AI assistants as a learning aid for research, drafting and debugging.
+- **Digital productivity** — Organising notes, tasks and files so learning and project work keep moving.
+- **Technology research** — Reading documentation and comparing options before committing to a tool.
+- **GitHub and development workflow** — Version control, commits and repository hygiene for personal projects.
+- **Personal website and portfolio projects** — This site itself — designed, built and maintained as a working project.
+
+## Web & technology work
+_Project previews_
+
+Builds and studies, including the site you are reading.
+
+- **Anish Gyawali — Portfolio Website** — This website: a Next.js portfolio designed and built from scratch to present four disciplines in one place. _Live project_ (Next.js, React, TypeScript, +3)
+- **Responsive Layout Study** — Rebuilding common layout patterns mobile-first, then checking them from 320px to large displays. _Learning project_ (CSS Grid, Flexbox, Tailwind CSS, +1)
+- **UI/UX Pattern Study** — Collected and analysed interface patterns — hierarchy, spacing, states and accessibility. _Learning project_ (Design analysis, Accessibility, Figma (exploration))
+
+_3 projects shown_
+
+## AI tools as a learning aid
+
+I use AI assistants for research, drafting and debugging — always reviewing the output and understanding the change before shipping it. The design decisions and the final implementation are mine.
+
+---
+
+# Digital Creator — Content, cuts and digital craft.
+
+> Short-form content, CapCut video editing, image design, social media management and legitimate digital services — the creative side of the same practice.
+
+Canonical: https://www.anishgyawali.info.np/#skills
+Part of: [Skills overview](https://www.anishgyawali.info.np/llms/skills.md) · [Portfolio index](https://www.anishgyawali.info.np/llms.txt)
+
+## Key facts
+
+- Discipline: Content & video
+- Primary tool: CapCut
+- Platforms: Reels · TikTok · Shorts
+- Templates: Published
+
+## Five kinds of creative work
+_Subcategories_
+
+Each one is a practical track with a defined scope — described plainly, with no borrowed case studies.
+
+- **Digital Content Creation** — Concept-first content for short-form platforms: what the piece is for, who it is for, and how it should feel. (Short-form content, Reels and social media content, Visual storytelling, Content planning, Creative concepts)
+- **Video Editing** — Editing in CapCut: pacing, captions, transitions and sound, exported for each platform's format. (Short-form video editing, Social media video editing, Reels and promotional videos, CapCut editing, CapCut templates)
+- **Image Editing & Design** — Static visuals that carry the same identity as the video work — covers, posts and promotional graphics. (Social media graphics, Visual content design, Image editing, Digital branding, Promotional visuals)
+- **Social Media Management** — Keeping an account consistent: planning, scheduling, replying, and reviewing what performed. (Social media account management, Content planning and scheduling, Audience engagement, Social media marketing, Business social media services, Online presence development)
+- **Gaming & Digital Technology Services** — Legitimate digital help only: official top-ups and genuine purchases. No cracked software, pirated apps or shared accounts. (Game top-up assistance, Assistance with purchasing legitimate premium applications and subscriptions, Digital product assistance, Technology-related digital help and services)
+
+_Legitimate services only. No cracked applications, pirated software, stolen accounts or unauthorised digital products — and no requests for account credentials._
+
+## Template gallery
+_CapCut templates_
+
+Editable templates — open one, swap the clips and text, then export.
+
+- **Short-form Opener** — A fast vertical opener with editable title text and a quick-cut sequence. Replace the clips and export. _Short-form_ (Editable)
+- **Promo Beat Cut** — Beat-matched promotional template for product or service announcements, with editable title slots. _Promotional_ (Editable)
+- **Caption Story** — Caption-led storytelling layout for talking-point clips, with clean lower thirds. _Story_ (Editable)
+- **Grid Reveal** — A grid reveal transition set for showcasing several clips in a single short video. _Visual_ (Editable)
+
+## A short, honest process.
+_How the work happens_
+
+No elaborate agency workflow — just the steps that keep a small project moving and predictable.
+
+- **Brief** — What it is for, who it is for, where it will be posted, and any brand constraints.
+- **Concept** — A short direction — structure, hook, pacing and the visual approach — agreed before editing.
+- **Build** — Editing or design work with clear checkpoints, so revisions happen early and cheaply.
+- **Deliver** — Exports at the right aspect ratio and length, with source files where agreed.
+
+## Digital creator projects
+_Creative work_
+
+Edits, templates and social content — including what is published today.
+
+- **Short-form Reel Edit** — A vertical short-form edit with hook-first pacing, captions and sound design in CapCut. _Creative practice_ (CapCut, Captions, Sound design)
+- **CapCut Template Set** — Editable CapCut templates published for others to open, customise and export. _Published templates_ (CapCut, Templates, Motion timing)
+- **Social Content Plan** — A working content plan: themes, formats, posting rhythm and a review loop. _Creative practice_ (Content planning, Scheduling, Analytics review)
+
+_3 projects shown_
+

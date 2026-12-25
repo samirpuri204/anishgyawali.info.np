@@ -1,0 +1,48 @@
+.dino-runner {
+  min-width: 0;
+}
+
+.dino-runner button {
+  color: #fff;
+  text-align: start;
+  background: none;
+  border: 0;
+  width: 100%;
+  min-height: 44px;
+  padding: 0;
+  display: block;
+}
+
+.dino-labels {
+  font: 12px/1.4 var(--mono);
+  justify-content: space-between;
+  gap: 12px;
+  display: flex;
+}
+
+.dino-runner button:hover .dino-labels > span:first-child {
+  text-underline-offset: 0.22em;
+  text-decoration: underline;
+}
+
+.dino-best {
+  color: #c9c9c9;
+  margin-inline-start: 5px;
+}
+
+.dino-scene {
+  inset-inline: 0;
+  width: 100%;
+  height: 76px;
+  image-rendering: pixelated;
+  display: block;
+  position: absolute;
+  bottom: calc(100% + 1px);
+}
+
+@media (max-width: 760px) {
+  .dino-runner {
+    grid-column: 1 / -1;
+    max-width: 320px;
+  }
+}
